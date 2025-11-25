@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carrinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadCarrinho()">
+
+<header>
+    <h1>Seu Carrinho</h1>
+    <a class="btn" href="index.html">Voltar aos Produtos</a>
+</header>
+
+<div id="carrinho"></div>
+
+<h3>Informe o CEP para entrega:</h3>
+<input type="text" id="cep" placeholder="Digite o CEP" maxlength="8">
+<button class="btn" onclick="buscarCEP()">Consultar CEP</button>
+
+<div id="endereco"></div>
+
+<button id="btnConfirmar" class="btn" onclick="confirmarPedido()" disabled>
+    Confirmar Pedido
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
